@@ -1,0 +1,6 @@
+name: FrozMCWorldCounter
+version: 1.0.0
+main: eu.frozmc.worldcounter.FrozMCWorldCounterPlugin
+api-version: '1.21'
+depend:
+  - PlaceholderAPI
